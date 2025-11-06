@@ -1,0 +1,44 @@
+08/07/2025
+- Download Materail UI
+- docs->data->material->getting-started->templates->dashboard
+- from dashboard folder implement the template into a project 
+- create vite project with react framework and typescript language , install node modules and mui library in the project
+- implement SideMenu First 
+    => SideMenu.tsx
+        - Use Drawer Component with width of 240
+        - Inside Drawer Component 2 Box and 1 Stack Component
+        - Box 1 contains SelectContent
+        - Box 2 contains MenuContent and CardAlert
+        - Stack contains an Avatar, Box which contains "name" and "email" inside Typography Component and an OptionsMenu Component
+    => SelectContent.tsx
+    => MenuContent.tsx
+    => MenuButton.tsx
+    => OptionsMenu.tsx
+    => CardAlert.tsx
+    
+- implement SideMenu and AppNavbar in Dashboard.tsx
+    - Installing required libraries
+    - Changes in path if required placing theme and shared-theme folder in project from template code (shared-theme code from material ui extractions)
+    => AppNavbar.tsx 
+    => SideMenuMobile.tsx 
+    => Header.tsx 
+	=> CustomDatePicker.tsx
+	=> NavbarBreadcrumbs.tsx
+	=> Search.tsx
+    => MainGrid.tsx 
+
+
+
+
+     
+
+
+
+     dealOwner
+     contactName
+     dealName
+     phoneNumber
+     email
+     dealAmount
+     dealType
+     campaign
